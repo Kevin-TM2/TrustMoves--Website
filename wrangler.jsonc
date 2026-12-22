@@ -2,7 +2,7 @@
   // Tells Cloudflare which site to update and where the pages are.
   // "name" must be the same as the site's name in Cloudflare.
   // The addresses trustmoves.co.uk and www are set in Cloudflare, not here.
-  "name": "yellow-mouse",
+  "name": "yellow-mouse-ff0c",
   "compatibility_date": "2026-12-01",
   "workers_dev": true,
   "assets": { "directory": "./site", "not_found_handling": "404-page" }
